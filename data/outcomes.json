@@ -387,7 +387,7 @@
    "status": "attending",
    "tier": "C",
    "trend": [
-    108,
+    null,
     null,
     null,
     null,
@@ -419,8 +419,8 @@
    "tier": "D",
    "trend": [
     85,
-    85,
     92,
+    null,
     null,
     null,
     null,
@@ -449,13 +449,13 @@
    "status": "attending",
    "tier": "A",
    "trend": [
-    152,
     150,
     144,
     152,
     156,
     151,
     151,
+    null,
     null,
     null,
     null,
@@ -480,7 +480,6 @@
    "status": "attending",
    "tier": "C",
    "trend": [
-    110,
     108,
     105,
     101,
@@ -489,6 +488,7 @@
     110,
     95,
     98,
+    null,
     null,
     null,
     null,
@@ -512,7 +512,6 @@
    "tier": "A+",
    "trend": [
     193,
-    193,
     195,
     197,
     196,
@@ -524,6 +523,7 @@
     196,
     null,
     null,
+    null,
     null
    ]
   },
@@ -533,8 +533,8 @@
    "gameId": 2026020495,
    "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
    "marketCount": 10,
-   "marketMax": 150,
-   "marketMedian": 90,
+   "marketMax": 140,
+   "marketMedian": 84,
    "marketMin": 70,
    "marketWithheld": false,
    "opponent": "Seattle Kraken",
@@ -542,7 +542,6 @@
    "status": "attending",
    "tier": "D",
    "trend": [
-    90,
     90,
     85,
     85,
@@ -555,7 +554,8 @@
     120,
     90,
     90,
-    90
+    90,
+    84
    ]
   },
   {
@@ -563,7 +563,7 @@
    "date": "2026-12-11",
    "gameId": 2026020513,
    "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-   "marketCount": 11,
+   "marketCount": 13,
    "marketMax": 215,
    "marketMedian": 155,
    "marketMin": 130,
@@ -573,7 +573,6 @@
    "status": "undecided",
    "tier": "A",
    "trend": [
-    null,
     171,
     170,
     170,
@@ -586,6 +585,7 @@
     163,
     154,
     154,
+    155,
     155
    ]
   },
@@ -606,7 +606,6 @@
    "trend": [
     null,
     null,
-    null,
     99,
     99,
     100,
@@ -617,6 +616,7 @@
     90,
     102,
     87,
+    88,
     88
    ]
   },
@@ -625,9 +625,9 @@
    "date": "2026-12-26",
    "gameId": 2026020611,
    "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-   "marketCount": 14,
+   "marketCount": 15,
    "marketMax": 250,
-   "marketMedian": 198,
+   "marketMedian": 189,
    "marketMin": 160,
    "marketWithheld": false,
    "opponent": "Vegas Golden Knights",
@@ -641,14 +641,14 @@
     null,
     null,
     null,
-    null,
     179,
     179,
     178,
     null,
     198,
     196,
-    198
+    198,
+    189
    ]
   },
   {
@@ -674,11 +674,11 @@
     null,
     null,
     null,
-    null,
     162,
     null,
     171,
     171,
+    148,
     148
    ]
   },
@@ -687,9 +687,9 @@
    "date": "2027-01-02",
    "gameId": 2026020663,
    "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-   "marketCount": 7,
+   "marketCount": 6,
    "marketMax": 279,
-   "marketMedian": 200,
+   "marketMedian": 204,
    "marketMin": 155,
    "marketWithheld": false,
    "opponent": "Toronto Maple Leafs",
@@ -697,7 +697,6 @@
    "status": "undecided",
    "tier": "A+",
    "trend": [
-    195,
     200,
     200,
     200,
@@ -710,7 +709,8 @@
     200,
     199,
     200,
-    200
+    200,
+    204
    ]
   },
   {
@@ -728,8 +728,8 @@
    "status": "undecided",
    "tier": "D",
    "trend": [
-    100,
     101,
+    102,
     102,
     102,
     102,
@@ -759,7 +759,6 @@
    "status": "undecided",
    "tier": "C",
    "trend": [
-    120,
     118,
     121,
     121,
@@ -767,6 +766,7 @@
     118,
     118,
     118,
+    106,
     106,
     106,
     106,
@@ -791,13 +791,13 @@
    "tier": "A",
    "trend": [
     227,
-    227,
     222,
     222,
     215,
     215,
     215,
     215,
+    250,
     250,
     250,
     250,
@@ -821,7 +821,6 @@
    "status": "undecided",
    "tier": "A+",
    "trend": [
-    190,
     192,
     192,
     192,
@@ -834,6 +833,7 @@
     179,
     179,
     179,
+    202,
     202
    ]
   },
@@ -853,7 +853,6 @@
    "tier": "B",
    "trend": [
     138,
-    138,
     136,
     136,
     136,
@@ -865,6 +864,7 @@
     140,
     140,
     140,
+    142,
     142
    ]
   },
@@ -886,7 +886,6 @@
     160,
     160,
     160,
-    160,
     null,
     null,
     198,
@@ -896,6 +895,7 @@
     158,
     158,
     158,
+    180,
     180
    ]
   },
@@ -926,7 +926,7 @@
     96,
     96,
     96,
-    96,
+    132,
     132
    ]
   },
@@ -957,7 +957,7 @@
     138,
     138,
     138,
-    138,
+    538,
     538
    ]
   },
@@ -1075,7 +1075,7 @@
     110,
     110,
     110,
-    110,
+    123,
     123,
     123,
     123,
@@ -1111,7 +1111,7 @@
     92,
     92,
     92,
-    92,
+    115,
     115,
     115
    ]
@@ -1133,7 +1133,6 @@
    "trend": [
     158,
     158,
-    158,
     157,
     157,
     160,
@@ -1143,6 +1142,7 @@
     157,
     154,
     154,
+    176,
     176,
     176
    ]
@@ -1171,9 +1171,9 @@
     151,
     151,
     151,
-    151,
     149,
     149,
+    178,
     178,
     178
    ]
@@ -1197,7 +1197,6 @@
     222,
     222,
     222,
-    222,
     235,
     235,
     235,
@@ -1205,6 +1204,7 @@
     235,
     232,
     232,
+    177,
     177,
     177
    ]
@@ -1235,7 +1235,7 @@
     122,
     122,
     122,
-    122,
+    134,
     134,
     134
    ]
@@ -1365,6 +1365,6 @@
    ]
   }
  ],
- "generated_at": "2026-12-03T16:00:57.194594+00:00",
+ "generated_at": "2026-12-04T16:01:24.109603+00:00",
  "season": "2026-27"
 }
