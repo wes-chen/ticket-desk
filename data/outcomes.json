@@ -449,7 +449,7 @@
    "status": "attending",
    "tier": "A",
    "trend": [
-    151,
+    null,
     null,
     null,
     null,
@@ -480,9 +480,9 @@
    "status": "attending",
    "tier": "C",
    "trend": [
-    110,
     95,
     98,
+    null,
     null,
     null,
     null,
@@ -511,11 +511,11 @@
    "status": "attending",
    "tier": "A+",
    "trend": [
-    194,
     195,
     195,
     196,
     196,
+    null,
     null,
     null,
     null,
@@ -532,17 +532,16 @@
    "date": "2026-12-08",
    "gameId": 2026020495,
    "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-   "marketCount": 10,
-   "marketMax": 110,
-   "marketMedian": 80,
-   "marketMin": 55,
+   "marketCount": 0,
+   "marketMax": null,
+   "marketMedian": null,
+   "marketMin": null,
    "marketWithheld": false,
    "opponent": "Seattle Kraken",
    "puckTime": "2026-12-09T03:00:00Z",
    "status": "attending",
    "tier": "D",
    "trend": [
-    102,
     101,
     101,
     90,
@@ -555,7 +554,8 @@
     82,
     82,
     80,
-    80
+    80,
+    null
    ]
   },
   {
@@ -563,17 +563,16 @@
    "date": "2026-12-11",
    "gameId": 2026020513,
    "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-   "marketCount": 14,
+   "marketCount": 17,
    "marketMax": 215,
-   "marketMedian": 148,
-   "marketMin": 121,
+   "marketMedian": 167,
+   "marketMin": 120,
    "marketWithheld": false,
    "opponent": "Los Angeles Kings",
    "puckTime": "2026-12-12T03:00:00Z",
    "status": "attending",
    "tier": "A",
    "trend": [
-    160,
     160,
     163,
     164,
@@ -586,7 +585,8 @@
     154,
     154,
     148,
-    148
+    148,
+    167
    ]
   },
   {
@@ -597,14 +597,13 @@
    "marketCount": 9,
    "marketMax": 155,
    "marketMedian": 89,
-   "marketMin": 74,
+   "marketMin": 79,
    "marketWithheld": false,
    "opponent": "Vancouver Canucks",
    "puckTime": "2026-12-15T03:00:00Z",
    "status": "attending",
    "tier": "D",
    "trend": [
-    152,
     100,
     100,
     90,
@@ -617,6 +616,7 @@
     88,
     88,
     89,
+    89,
     89
    ]
   },
@@ -625,9 +625,9 @@
    "date": "2026-12-26",
    "gameId": 2026020611,
    "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-   "marketCount": 16,
+   "marketCount": 14,
    "marketMax": 250,
-   "marketMedian": 189,
+   "marketMedian": 179,
    "marketMin": 145,
    "marketWithheld": false,
    "opponent": "Vegas Golden Knights",
@@ -635,7 +635,6 @@
    "status": "undecided",
    "tier": "A+",
    "trend": [
-    null,
     179,
     179,
     178,
@@ -648,7 +647,8 @@
     184,
     184,
     189,
-    189
+    189,
+    179
    ]
   },
   {
@@ -656,17 +656,16 @@
    "date": "2027-01-01",
    "gameId": 2026020653,
    "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-   "marketCount": 13,
-   "marketMax": 199,
-   "marketMedian": 145,
-   "marketMin": 135,
+   "marketCount": 0,
+   "marketMax": null,
+   "marketMedian": null,
+   "marketMin": null,
    "marketWithheld": false,
    "opponent": "Philadelphia Flyers",
    "puckTime": "2027-01-01T21:00:00Z",
    "status": "undecided",
    "tier": "A",
    "trend": [
-    null,
     null,
     null,
     162,
@@ -679,7 +678,8 @@
     142,
     142,
     145,
-    145
+    145,
+    null
    ]
   },
   {
@@ -687,17 +687,16 @@
    "date": "2027-01-02",
    "gameId": 2026020663,
    "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-   "marketCount": 8,
-   "marketMax": 279,
-   "marketMedian": 204,
-   "marketMin": 155,
+   "marketCount": 0,
+   "marketMax": null,
+   "marketMedian": null,
+   "marketMin": null,
    "marketWithheld": false,
    "opponent": "Toronto Maple Leafs",
    "puckTime": "2027-01-03T00:00:00Z",
    "status": "undecided",
    "tier": "A+",
    "trend": [
-    200,
     200,
     200,
     200,
@@ -710,7 +709,8 @@
     204,
     204,
     204,
-    204
+    204,
+    null
    ]
   },
   {
@@ -718,10 +718,10 @@
    "date": "2027-01-04",
    "gameId": 2026020680,
    "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-   "marketCount": 7,
-   "marketMax": 385,
-   "marketMedian": 102,
-   "marketMin": 96,
+   "marketCount": 0,
+   "marketMax": null,
+   "marketMedian": null,
+   "marketMin": null,
    "marketWithheld": false,
    "opponent": "New Jersey Devils",
    "puckTime": "2027-01-05T03:00:00Z",
@@ -741,7 +741,7 @@
     102,
     102,
     102,
-    102
+    null
    ]
   },
   {
@@ -760,7 +760,7 @@
    "tier": "C",
    "trend": [
     118,
-    118,
+    106,
     106,
     106,
     106,
@@ -791,7 +791,7 @@
    "tier": "A",
    "trend": [
     215,
-    215,
+    250,
     250,
     250,
     250,
@@ -827,11 +827,11 @@
     179,
     179,
     179,
-    179,
     202,
     202,
     202,
     202,
+    174,
     174,
     174,
     174
@@ -858,7 +858,7 @@
     140,
     140,
     140,
-    140,
+    142,
     142,
     142,
     142,
@@ -884,7 +884,6 @@
    "tier": "A",
    "trend": [
     198,
-    198,
     null,
     158,
     158,
@@ -894,6 +893,7 @@
     180,
     180,
     180,
+    183,
     183,
     183,
     183
@@ -920,7 +920,7 @@
     96,
     96,
     96,
-    96,
+    132,
     132,
     132,
     132,
@@ -951,11 +951,11 @@
     138,
     138,
     138,
-    138,
     538,
     538,
     538,
     538,
+    241,
     241,
     241,
     241
@@ -1069,7 +1069,7 @@
    "status": "undecided",
    "tier": "C",
    "trend": [
-    110,
+    123,
     123,
     123,
     123,
@@ -1105,7 +1105,7 @@
     92,
     92,
     92,
-    92,
+    115,
     115,
     115,
     115,
@@ -1131,12 +1131,12 @@
    "status": "undecided",
    "tier": "B",
    "trend": [
-    160,
     157,
     157,
     157,
     154,
     154,
+    176,
     176,
     176,
     176,
@@ -1165,9 +1165,9 @@
     151,
     151,
     151,
-    151,
     149,
     149,
+    178,
     178,
     178,
     178,
@@ -1196,9 +1196,9 @@
     235,
     235,
     235,
-    235,
     232,
     232,
+    177,
     177,
     177,
     177,
@@ -1229,7 +1229,7 @@
     122,
     122,
     122,
-    122,
+    134,
     134,
     134,
     134,
@@ -1365,6 +1365,6 @@
    ]
   }
  ],
- "generated_at": "2026-12-09T15:58:25.405157+00:00",
+ "generated_at": "2026-12-10T15:57:37.212254+00:00",
  "season": "2026-27"
 }
