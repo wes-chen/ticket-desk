@@ -542,12 +542,12 @@
    "status": "attending",
    "tier": "D",
    "trend": [
-    84,
     80,
     82,
     82,
     80,
     80,
+    null,
     null,
     null,
     null,
@@ -573,7 +573,6 @@
    "status": "attending",
    "tier": "A",
    "trend": [
-    155,
     156,
     154,
     154,
@@ -581,6 +580,7 @@
     148,
     167,
     161,
+    null,
     null,
     null,
     null,
@@ -604,7 +604,6 @@
    "status": "attending",
    "tier": "D",
    "trend": [
-    88,
     86,
     88,
     88,
@@ -617,6 +616,7 @@
     88,
     null,
     null,
+    null,
     null
    ]
   },
@@ -625,17 +625,16 @@
    "date": "2026-12-26",
    "gameId": 2026020611,
    "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-   "marketCount": 11,
-   "marketMax": 249,
-   "marketMedian": 203,
-   "marketMin": 147,
+   "marketCount": 12,
+   "marketMax": 278,
+   "marketMedian": 206,
+   "marketMin": 136,
    "marketWithheld": false,
    "opponent": "Vegas Golden Knights",
    "puckTime": "2026-12-27T03:00:00Z",
    "status": "attending",
    "tier": "A+",
    "trend": [
-    189,
     185,
     184,
     184,
@@ -648,7 +647,8 @@
     184,
     200,
     202,
-    203
+    203,
+    206
    ]
   },
   {
@@ -656,9 +656,9 @@
    "date": "2027-01-01",
    "gameId": 2026020653,
    "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-   "marketCount": 12,
+   "marketCount": 13,
    "marketMax": 199,
-   "marketMedian": 142,
+   "marketMedian": 145,
    "marketMin": 135,
    "marketWithheld": false,
    "opponent": "Philadelphia Flyers",
@@ -666,7 +666,6 @@
    "status": "attending",
    "tier": "A",
    "trend": [
-    148,
     144,
     142,
     142,
@@ -679,7 +678,8 @@
     142,
     142,
     142,
-    142
+    142,
+    145
    ]
   },
   {
@@ -687,9 +687,9 @@
    "date": "2027-01-02",
    "gameId": 2026020663,
    "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-   "marketCount": 5,
-   "marketMax": 207,
-   "marketMedian": 180,
+   "marketCount": 8,
+   "marketMax": 725,
+   "marketMedian": 207,
    "marketMin": 167,
    "marketWithheld": false,
    "opponent": "Toronto Maple Leafs",
@@ -702,7 +702,6 @@
     204,
     204,
     204,
-    204,
     null,
     null,
     null,
@@ -710,7 +709,8 @@
     null,
     194,
     180,
-    180
+    180,
+    207
    ]
   },
   {
@@ -720,7 +720,7 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
    "marketCount": 4,
    "marketMax": 190,
-   "marketMedian": 165,
+   "marketMedian": 166,
    "marketMin": 121,
    "marketWithheld": false,
    "opponent": "New Jersey Devils",
@@ -733,7 +733,6 @@
     102,
     102,
     102,
-    102,
     null,
     null,
     null,
@@ -741,7 +740,8 @@
     null,
     180,
     164,
-    165
+    165,
+    166
    ]
   },
   {
@@ -766,7 +766,7 @@
     106,
     106,
     106,
-    106,
+    null,
     null,
     null,
     null,
@@ -800,7 +800,7 @@
     250,
     250,
     250,
-    250,
+    null,
     null,
     null,
     null
@@ -823,7 +823,7 @@
    "trend": [
     202,
     202,
-    202,
+    174,
     174,
     174,
     174,
@@ -885,7 +885,7 @@
    "trend": [
     180,
     180,
-    180,
+    183,
     183,
     183,
     183,
@@ -947,7 +947,7 @@
    "trend": [
     538,
     538,
-    538,
+    241,
     241,
     241,
     241,
@@ -1365,6 +1365,6 @@
    ]
   }
  ],
- "generated_at": "2026-12-17T15:58:12.862406+00:00",
+ "generated_at": "2026-12-18T15:58:37.104932+00:00",
  "season": "2026-27"
 }
