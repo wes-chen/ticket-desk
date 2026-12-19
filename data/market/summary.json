@@ -1,6 +1,6 @@
 {
   "_comment": "Derived from the per-source stores in data/market/ by scripts/summarize_market.py. low/high are the cheapest and priciest listings in the WHOLE ARENA, all-in, on TickPick - NOT a comp for any specific seat, and NOT the channel these tickets are sold on. See the script docstring.",
-  "generatedAt": "2026-12-18T19:40:14Z",
+  "generatedAt": "2026-12-19T19:03:41Z",
   "source": "tickpick",
   "sources": [
     "gametime",
@@ -12,19 +12,19 @@
     "perSource": {
       "gametime": {
         "games": 44,
-        "medianRatioToPrimary": 1.0658,
+        "medianRatioToPrimary": 1.0729,
         "minRatio": 0.76,
         "maxRatio": 4.3913
       },
       "scorebig": {
         "games": 40,
-        "medianRatioToPrimary": 1.5135,
+        "medianRatioToPrimary": 1.4999,
         "minRatio": 0.6536,
         "maxRatio": 4.617
       },
       "ticketnetwork": {
         "games": 31,
-        "medianRatioToPrimary": 1.4305,
+        "medianRatioToPrimary": 1.4365,
         "minRatio": 0.72,
         "maxRatio": 4.617
       }
@@ -35,9 +35,9 @@
   "priceBasis": "all_in_whole_arena",
   "isOwnChannel": false,
   "confidence": "measured",
-  "observationDays": 95,
+  "observationDays": 96,
   "firstObservedDate": "2026-09-05",
-  "lastObservedDate": "2026-12-18",
+  "lastObservedDate": "2026-12-19",
   "games": [
     {
       "gameId": 2026010032,
@@ -602,28 +602,28 @@
     {
       "gameId": 2026020611,
       "date": "2026-12-26",
-      "low": 108.0,
-      "high": 3061.0,
-      "observedDate": "2026-12-18",
-      "observations": 69,
+      "low": 97.0,
+      "high": 3076.0,
+      "observedDate": "2026-12-19",
+      "observations": 70,
       "lowFirst": 83,
       "lowFirstDate": "2026-09-05",
-      "lowDelta": 25.0,
+      "lowDelta": 14.0,
       "otherSources": {
         "gametime": {
-          "low": 110,
+          "low": 102,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "ticketnetwork": {
-          "low": 146.19,
+          "low": 131.19,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "scorebig": {
-          "low": 146.19,
-          "high": 3389.94,
-          "observedDate": "2026-12-18"
+          "low": 131.19,
+          "high": 4747.44,
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -631,27 +631,27 @@
       "gameId": 2026020653,
       "date": "2027-01-01",
       "low": 60.0,
-      "high": 3203.0,
-      "observedDate": "2026-12-18",
-      "observations": 67,
+      "high": 3209.0,
+      "observedDate": "2026-12-19",
+      "observations": 68,
       "lowFirst": 73,
       "lowFirstDate": "2026-09-05",
       "lowDelta": -13.0,
       "otherSources": {
         "gametime": {
-          "low": 60,
+          "low": 63,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "ticketnetwork": {
-          "low": 84.94,
+          "low": 86.19,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "scorebig": {
-          "low": 84.94,
-          "high": 3251.19,
-          "observedDate": "2026-12-18"
+          "low": 86.19,
+          "high": 2083.69,
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -659,27 +659,27 @@
       "gameId": 2026020663,
       "date": "2027-01-02",
       "low": 86.0,
-      "high": 3079.0,
-      "observedDate": "2026-12-18",
-      "observations": 64,
+      "high": 3094.0,
+      "observedDate": "2026-12-19",
+      "observations": 65,
       "lowFirst": 67,
       "lowFirstDate": "2026-09-05",
       "lowDelta": 19.0,
       "otherSources": {
         "gametime": {
-          "low": 103,
+          "low": 108,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "ticketnetwork": {
-          "low": 121.19,
+          "low": 113.69,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "scorebig": {
-          "low": 121.19,
+          "low": 113.69,
           "high": 2376.19,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -687,9 +687,9 @@
       "gameId": 2026020680,
       "date": "2027-01-04",
       "low": 36.0,
-      "high": 2553.0,
-      "observedDate": "2026-12-18",
-      "observations": 63,
+      "high": 2607.0,
+      "observedDate": "2026-12-19",
+      "observations": 64,
       "lowFirst": 25,
       "lowFirstDate": "2026-09-05",
       "lowDelta": 11.0,
@@ -697,17 +697,17 @@
         "gametime": {
           "low": 37,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "ticketnetwork": {
           "low": 54.94,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "scorebig": {
           "low": 54.94,
-          "high": 2338.69,
-          "observedDate": "2026-12-18"
+          "high": 1689.94,
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -715,9 +715,9 @@
       "gameId": 2026020693,
       "date": "2027-01-06",
       "low": 36.0,
-      "high": 2871.0,
-      "observedDate": "2026-12-18",
-      "observations": 61,
+      "high": 2888.0,
+      "observedDate": "2026-12-19",
+      "observations": 62,
       "lowFirst": 30,
       "lowFirstDate": "2026-09-05",
       "lowDelta": 6.0,
@@ -725,17 +725,17 @@
         "gametime": {
           "low": 38,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "ticketnetwork": {
           "low": 56.19,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "scorebig": {
           "low": 56.19,
           "high": 6706.19,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -743,27 +743,27 @@
       "gameId": 2026020708,
       "date": "2027-01-08",
       "low": 81.0,
-      "high": 4270.0,
-      "observedDate": "2026-12-18",
-      "observations": 56,
+      "high": 4291.0,
+      "observedDate": "2026-12-19",
+      "observations": 57,
       "lowFirst": 60,
       "lowFirstDate": "2026-09-05",
       "lowDelta": 21.0,
       "otherSources": {
         "gametime": {
-          "low": 84,
+          "low": 85,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "ticketnetwork": {
-          "low": 109.94,
+          "low": 113.69,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "scorebig": {
-          "low": 109.94,
-          "high": 6488.69,
-          "observedDate": "2026-12-18"
+          "low": 113.69,
+          "high": 6812.44,
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -771,17 +771,17 @@
       "gameId": 2026020721,
       "date": "2027-01-09",
       "low": 72.0,
-      "high": 1849.0,
-      "observedDate": "2026-12-18",
-      "observations": 56,
+      "high": 2061.0,
+      "observedDate": "2026-12-19",
+      "observations": 57,
       "lowFirst": 76,
       "lowFirstDate": "2026-09-05",
       "lowDelta": -4.0,
       "otherSources": {
         "gametime": {
-          "low": 75,
+          "low": 76,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "ticketnetwork": {
           "low": 101.19,
@@ -791,7 +791,7 @@
         "scorebig": {
           "low": 101.19,
           "high": 2376.19,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -799,9 +799,9 @@
       "gameId": 2026020781,
       "date": "2027-01-18",
       "low": 48.0,
-      "high": 1488.0,
-      "observedDate": "2026-12-18",
-      "observations": 52,
+      "high": 1484.0,
+      "observedDate": "2026-12-19",
+      "observations": 53,
       "lowFirst": 34,
       "lowFirstDate": "2026-09-05",
       "lowDelta": 14.0,
@@ -809,7 +809,7 @@
         "gametime": {
           "low": 50,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "ticketnetwork": {
           "low": 78.69,
@@ -819,7 +819,7 @@
         "scorebig": {
           "low": 71.19,
           "high": 3371.19,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -827,17 +827,17 @@
       "gameId": 2026020823,
       "date": "2027-01-23",
       "low": 70.0,
-      "high": 1841.0,
-      "observedDate": "2026-12-18",
-      "observations": 51,
+      "high": 1822.0,
+      "observedDate": "2026-12-19",
+      "observations": 52,
       "lowFirst": 70,
       "lowFirstDate": "2026-09-05",
       "lowDelta": 0.0,
       "otherSources": {
         "gametime": {
-          "low": 73,
+          "low": 76,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "ticketnetwork": {
           "low": 99.94,
@@ -847,25 +847,25 @@
         "scorebig": {
           "low": 97.44,
           "high": 6706.19,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         }
       }
     },
     {
       "gameId": 2026020860,
       "date": "2027-01-28",
-      "low": 33.0,
+      "low": 32.0,
       "high": 3696.0,
-      "observedDate": "2026-12-18",
-      "observations": 49,
+      "observedDate": "2026-12-19",
+      "observations": 50,
       "lowFirst": 31,
       "lowFirstDate": "2026-09-05",
-      "lowDelta": 2.0,
+      "lowDelta": 1.0,
       "otherSources": {
         "gametime": {
-          "low": 35,
+          "low": 34,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "ticketnetwork": {
           "low": 53.69,
@@ -873,9 +873,9 @@
           "observedDate": "2026-12-15"
         },
         "scorebig": {
-          "low": 53.69,
-          "high": 3936.19,
-          "observedDate": "2026-12-18"
+          "low": 52.44,
+          "high": 4092.44,
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -883,17 +883,17 @@
       "gameId": 2026020867,
       "date": "2027-01-30",
       "low": 77.0,
-      "high": 1368.0,
-      "observedDate": "2026-12-18",
-      "observations": 47,
+      "high": 1356.0,
+      "observedDate": "2026-12-19",
+      "observations": 48,
       "lowFirst": 67,
       "lowFirstDate": "2026-09-05",
       "lowDelta": 10.0,
       "otherSources": {
         "gametime": {
-          "low": 82,
+          "low": 83,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "ticketnetwork": {
           "low": 75,
@@ -903,7 +903,7 @@
         "scorebig": {
           "low": 106.19,
           "high": 6706.19,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -912,8 +912,8 @@
       "date": "2027-02-10",
       "low": 39.0,
       "high": 2597.0,
-      "observedDate": "2026-12-18",
-      "observations": 46,
+      "observedDate": "2026-12-19",
+      "observations": 47,
       "lowFirst": 39,
       "lowFirstDate": "2026-09-05",
       "lowDelta": 0.0,
@@ -921,12 +921,12 @@
         "gametime": {
           "low": 43,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "scorebig": {
-          "low": 59.94,
+          "low": 61.19,
           "high": 6706.19,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -935,8 +935,8 @@
       "date": "2027-02-13",
       "low": 65.0,
       "high": 1655.0,
-      "observedDate": "2026-12-18",
-      "observations": 44,
+      "observedDate": "2026-12-19",
+      "observations": 45,
       "lowFirst": 62,
       "lowFirstDate": "2026-09-05",
       "lowDelta": 3.0,
@@ -944,35 +944,35 @@
         "gametime": {
           "low": 90,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "scorebig": {
-          "low": 93.69,
-          "high": 1521.19,
-          "observedDate": "2026-12-18"
+          "low": 92.44,
+          "high": 2241.19,
+          "observedDate": "2026-12-19"
         }
       }
     },
     {
       "gameId": 2026020935,
       "date": "2027-02-15",
-      "low": 45.0,
-      "high": 1248.0,
-      "observedDate": "2026-12-18",
-      "observations": 42,
+      "low": 41.0,
+      "high": 1249.0,
+      "observedDate": "2026-12-19",
+      "observations": 43,
       "lowFirst": 41,
       "lowFirstDate": "2026-09-05",
-      "lowDelta": 4.0,
+      "lowDelta": 0.0,
       "otherSources": {
         "gametime": {
-          "low": 48,
+          "low": 44,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "scorebig": {
-          "low": 68.69,
-          "high": 1913.69,
-          "observedDate": "2026-12-18"
+          "low": 63.69,
+          "high": 1972.44,
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -990,12 +990,12 @@
         "gametime": {
           "low": 38,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "scorebig": {
           "low": 56.19,
-          "high": 1521.19,
-          "observedDate": "2026-12-18"
+          "high": 1788.69,
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -1013,12 +1013,12 @@
         "gametime": {
           "low": 34,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "scorebig": {
           "low": 52.44,
           "high": 6706.19,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -1036,12 +1036,12 @@
         "gametime": {
           "low": 80,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "scorebig": {
           "low": 106.19,
           "high": 3298.69,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -1057,14 +1057,14 @@
       "lowDelta": 9,
       "otherSources": {
         "gametime": {
-          "low": 76,
+          "low": 77,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "scorebig": {
           "low": 102.44,
-          "high": 2137.44,
-          "observedDate": "2026-12-18"
+          "high": 2241.19,
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -1082,12 +1082,12 @@
         "gametime": {
           "low": 93,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "scorebig": {
           "low": 108.69,
           "high": 2052.44,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -1103,14 +1103,14 @@
       "lowDelta": 5,
       "otherSources": {
         "gametime": {
-          "low": 50,
+          "low": 49,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         },
         "scorebig": {
-          "low": 69.94,
+          "low": 68.69,
           "high": 1671.19,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -1126,9 +1126,9 @@
       "lowDelta": 2,
       "otherSources": {
         "gametime": {
-          "low": 51,
+          "low": 48,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -1144,9 +1144,9 @@
       "lowDelta": -2,
       "otherSources": {
         "gametime": {
-          "low": 51,
+          "low": 54,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -1164,7 +1164,7 @@
         "gametime": {
           "low": 45,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         }
       }
     },
@@ -1180,9 +1180,9 @@
       "lowDelta": 5,
       "otherSources": {
         "gametime": {
-          "low": 100,
+          "low": 97,
           "high": null,
-          "observedDate": "2026-12-18"
+          "observedDate": "2026-12-19"
         }
       }
     }
