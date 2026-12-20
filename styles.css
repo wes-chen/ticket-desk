@@ -184,18 +184,19 @@ button{font-family:inherit}
 .qrow.urgent .qcut{color:var(--down)}
 .qempty{font-size:14px;color:var(--mut);margin:6px 0}
 
-/* footer: illustrated duotone artwork, top fades into the page background */
-.ft{margin:18px calc(-1 * var(--pad)) 0;position:relative;overflow:hidden;
-  height:clamp(220px,38vh,340px);
-  background:
-    linear-gradient(to bottom,var(--bg) 0%,rgba(5,9,13,0) 42%),
-    url("assets/footer-duotone.webp") 55% bottom/cover no-repeat,
-    #07232b}
-.ft p{position:absolute;left:0;right:0;bottom:14px;margin:0;text-align:center;
-  font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--ink);
-  text-shadow:0 1px 6px rgba(0,0,0,.8)}
+/* footer: plain ruled sign-off; the wave background carries the artwork */
+.ft{margin:18px calc(-1 * var(--pad)) 0;border-top:1px solid var(--line);
+  padding:18px var(--pad) 26px}
+.ft p{margin:0;text-align:center;
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--mut)}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* phone portrait: cover would scale the landscape print to viewport height
+   and crop to a third of its width. Size by width instead so the whole
+   composition reads, anchored on the crest. */
+@media (max-width:700px){
+  body::before{background-size:165vw auto;background-position:38% top}
+}
 @media (max-width:420px){
   .hero h2{font-size:42px}
   .cd{gap:10px}

@@ -46,9 +46,9 @@ jobs:
         run: |
           mkdir -p pages/data pages/assets
           cp index.html styles.css app.js pages/
-          cp assets/footer-duotone.webp assets/wave-points.webp pages/assets/
+          cp assets/wave-points.webp pages/assets/
           cp data/schedule.json data/outcomes.json pages/data/
-          test -f pages/index.html && test -f pages/data/outcomes.json && test -f pages/assets/footer-duotone.webp && test -f pages/assets/wave-points.webp
+          test -f pages/index.html && test -f pages/data/outcomes.json && test -f pages/assets/wave-points.webp
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
