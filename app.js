@@ -9,7 +9,11 @@
   };
   var STATUS_CLASS = {
     listed: "listed", sold: "sold", attending: "attending",
-    exchanged: "exchanged", undecided: ""
+    exchanged: "exchanged", undecided: "undecided"
+  };
+  var STATUS_SHORT = {
+    listed: "LISTED", sold: "SOLD", attending: "GOING",
+    exchanged: "EXCH", undecided: "OPEN"
   };
   var TIER_CODE = { PRESEASON: "PRE", "A+": "A+", A: "A", B: "B", C: "C", D: "D" };
   var TIER_CREDIT = { PRESEASON: 51, "A+": 120, A: 109, B: 100, C: 83, D: 69 };
@@ -121,8 +125,8 @@
     games.forEach(function (g) { counts[g.status] = (counts[g.status] || 0) + 1; });
     var decided = games.length - counts.undecided;
     var order = ["attending", "exchanged", "sold", "listed", "undecided"];
-    var colors = { listed: "#2dd4bf", sold: "#3fae6a", attending: "#3b82c4",
-                   exchanged: "#c99a2e", undecided: "#33454f" };
+    var colors = { listed: "#2dd4bf", sold: "#4ade80", attending: "#60a5fa",
+                   exchanged: "#fbbf24", undecided: "#147d74" };
     var stack = order.map(function (st) {
       if (!counts[st]) return "";
       var pct = (counts[st] / games.length * 100).toFixed(1);
@@ -235,13 +239,14 @@
           ' aria-label="' + esc(g.opponent) + " " + esc(fmtWhen(g)) + " — " + esc(g.tier) +
           " tier — " + esc(STATUS_LABEL[g.status]) + '">' +
           "<b>" + day + "</b>" +
-          '<span class="tcode">' + esc(g.abbrev) + " · " + esc(tc) + "</span></button></span>";
+          '<span class="tcode">' + esc(g.abbrev) + " · " + esc(tc) + "</span>" +
+          '<span class="st">' + esc(STATUS_SHORT[g.status]) + "</span></button></span>";
       }).join("");
       var n = byMonth[m].length, rws = Math.ceil(n / 5), cls = Math.ceil(n / rws);
       return '<div class="mrow"><div class="mlab">' + monthName(m) + '</div><div class="dots" style="--cols:' + cls + '">' + dots + "</div></div>";
     }).join("");
     var skey = [["Listed", "#2dd4bf"], ["Sold", "#4ade80"], ["Going", "#60a5fa"],
-                ["Exchanged", "#fbbf24"], ["To decide", "#5f7a83"]].map(function (s) {
+                ["Exchanged", "#fbbf24"], ["To decide (outlined)", "#2dd4bf"]].map(function (s) {
       return '<span><i style="background:' + s[1] + '"></i>' + s[0] + "</span>";
     }).join("");
     return '<section class="card"><h3>SEASON TIMELINE</h3><div class="tgrid">' + rows + "</div>" +

@@ -6,7 +6,7 @@
   --bg:#05090d; --panel:#05090d; --line:#1c2f3a;
   --ink:#e8f1f2; --mut:#8fa6ad; --dim:#637d87;
   --teal:#2dd4bf; --teal-dk:#0d9488;
-  --going:#3b82c4; --sold:#3fae6a; --exch:#c99a2e; --open:#33454f;
+  --going:#60a5fa; --sold:#4ade80; --exch:#fbbf24; --open:#2dd4bf;
   --up:#5cc98a; --down:#e06c5c;
   --display:"Arial Narrow","Helvetica Neue Condensed","Roboto Condensed",-apple-system,sans-serif;
   --mono:ui-monospace,Menlo,Consolas,monospace;
@@ -91,24 +91,31 @@ button{font-family:inherit}
 .spark .scap.up{color:var(--up)}
 .spark .scap.down{color:var(--down)}
 
-/* timeline: schedule cells */
+/* timeline: schedule cells. Dark + outline: open dates get a bright teal
+   outline and teal date; decided games recede to a colored left edge.
+   Status word in every cell so color is never the only signal. */
 .mrow{display:flex;gap:12px;align-items:flex-start;margin:12px 0}
 .mlab{width:36px;flex:none;font-family:var(--mono);font-size:11px;font-weight:800;
   color:var(--dim);padding-top:8px;letter-spacing:.1em}
 .dots{display:flex;gap:6px;flex-wrap:wrap;align-items:flex-start}
 .tcell{display:block}
-.dot{--sc:var(--open);min-width:64px;padding:7px 8px;text-align:left;cursor:pointer;
-  background:transparent;color:var(--ink);border:1px solid var(--line);
-  border-top:3px solid var(--sc);border-radius:3px;
+.dot{--sc:var(--open);min-width:68px;padding:9px 10px;text-align:left;cursor:pointer;
+  background:#0a141b;color:var(--ink);border:1px solid #22363f;
+  border-left:4px solid var(--sc);border-radius:3px;
   -webkit-tap-highlight-color:transparent}
-.dot b{display:block;font-family:var(--mono);font-size:17px;line-height:1.15;
+.dot b{display:block;font-family:var(--mono);font-size:20px;line-height:1.15;
   font-variant-numeric:tabular-nums}
-.dot .tcode{font-family:var(--mono);font-size:9.5px;letter-spacing:.05em;color:var(--mut)}
+.dot .tcode{display:block;font-family:var(--mono);font-size:11px;font-weight:700;
+  letter-spacing:.05em;color:#a9bfc6}
+.dot .st{display:block;font-family:var(--mono);font-size:9.5px;font-weight:800;
+  letter-spacing:.12em;margin-top:3px;color:var(--sc)}
 .dot.listed{--sc:var(--teal)}
 .dot.sold{--sc:var(--sold)}
 .dot.exchanged{--sc:var(--exch)}
 .dot.attending{--sc:var(--going)}
-.dot.sel{outline:2px solid var(--teal);outline-offset:1px}
+.dot.undecided{--sc:var(--open);border:2px solid var(--teal);background:#0b2e2a}
+.dot.undecided b{color:#5eead4}
+.dot.sel{outline:2px solid #fff;outline-offset:2px}
 .tlegend{font-size:12px;color:var(--dim);margin:12px 0 2px}
 .skey{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px;font-size:12px;color:var(--mut)}
 .skey i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px}
@@ -184,7 +191,7 @@ button{font-family:inherit}
   .hero h2{font-size:42px}
   .cd{gap:10px}
   .cd b{font-size:24px}
-  .dot{min-width:58px}
+  .dot{min-width:62px;padding:8px 9px}
 }
 
 /* desktop: widen into a multi-column view */
