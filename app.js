@@ -384,9 +384,7 @@
     var when = d && !isNaN(d) ? d.toLocaleString(undefined, {
       month: "short", day: "numeric", hour: "numeric", minute: "2-digit"
     }) : "—";
-    return '<footer class="ft"><svg viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true">' +
-      '<path class="wave" d="M0,120 L0,86 Q120,64 240,78 T600,70 L600,120 Z"/>' +
-      '<path class="fin" d="M392,74 Q404,34 438,18 Q424,52 430,76 Z"/></svg>' +
+    return '<footer class="ft">' +
       "<p>Data refreshes daily · Updated " + esc(when) + "</p></footer>";
   }
 

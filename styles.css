@@ -168,13 +168,16 @@ button{font-family:inherit}
 .qrow.urgent .qcut{color:var(--down)}
 .qempty{font-size:14px;color:var(--mut);margin:6px 0}
 
-/* footer: duotone band, structure ready for illustrated artwork */
-.ft{margin:18px calc(-1 * var(--pad)) 0;background:#07232b;position:relative;overflow:hidden}
-.ft svg{display:block;width:100%;height:120px}
-.ft .wave{fill:var(--teal);opacity:.28}
-.ft .fin{fill:var(--teal);opacity:.85}
+/* footer: illustrated duotone artwork, top fades into the page background */
+.ft{margin:18px calc(-1 * var(--pad)) 0;position:relative;overflow:hidden;
+  height:clamp(220px,38vh,340px);
+  background:
+    linear-gradient(to bottom,var(--bg) 0%,rgba(5,9,13,0) 42%),
+    url("assets/footer-duotone.webp") 55% bottom/cover no-repeat,
+    #07232b}
 .ft p{position:absolute;left:0;right:0;bottom:14px;margin:0;text-align:center;
-  font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--ink)}
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--ink);
+  text-shadow:0 1px 6px rgba(0,0,0,.8)}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media (max-width:420px){

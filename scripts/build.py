@@ -36,7 +36,7 @@ import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
-SITE_FILES = ["index.html", "styles.css", "app.js"]
+SITE_FILES = ["index.html", "styles.css", "app.js", "assets/footer-duotone.webp"]
 DATA_FILES = ["data/schedule.json", "data/outcomes.json"]
 # Order matters only for which failure is reported first; both must pass.
 GATES = ["scripts/check_privacy.py", "scripts/check_readonly.py"]
@@ -50,7 +50,9 @@ def assemble(root: pathlib.Path) -> pathlib.Path:
         shutil.rmtree(dist)
     (dist / "data").mkdir(parents=True)
     for rel in SITE_FILES:
-        shutil.copy2(root / rel, dist / pathlib.Path(rel).name)
+        dest = dist / rel
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(root / rel, dest)
     for rel in DATA_FILES:
         shutil.copy2(root / rel, dist / "data" / pathlib.Path(rel).name)
     return dist
@@ -115,6 +117,7 @@ def self_test() -> int:
         (root / "scripts").mkdir(parents=True)
         (root / "data").mkdir()
         for rel in SITE_FILES + DATA_FILES:
+            (root / rel).parent.mkdir(parents=True, exist_ok=True)
             (root / rel).write_text(f"source:{rel}\n")
         # Both stubs exist whatever GATES says, so a gate dropped from GATES shows up
         # as a stub that never ran rather than as a crash in the fixture.
@@ -136,8 +139,8 @@ def self_test() -> int:
     privacy, readonly = PRIVACY, READONLY
     # Spelled out, not derived from SITE_FILES/DATA_FILES: an expectation computed from
     # the constant under test cannot notice that constant losing a file.
-    expected_files = ["app.js", "data/outcomes.json", "data/schedule.json",
-                      "index.html", "styles.css"]
+    expected_files = ["app.js", "assets/footer-duotone.webp", "data/outcomes.json",
+                      "data/schedule.json", "index.html", "styles.css"]
 
     # 1. Fresh tree, no dist/: the case that used to fail on the circular message.
     with tempfile.TemporaryDirectory() as t:
