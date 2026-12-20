@@ -70,23 +70,29 @@
     return best;
   }
 
+  function renderTopbar() {
+    return '<header class="topbar"><span class="wordmark">SHARKS TICKET DESK</span>' +
+      '<span class="season">2026-27 · 44 HOME GAMES</span></header>';
+  }
+
   function renderHero(g) {
     if (!g) {
       return '<section class="hero"><div><p class="kick">2026-27 SEASON</p>' +
         '<h2>Season complete</h2><p class="meta">All 44 home games are in the books.</p></div></section>';
     }
     var pill = g.status !== "undecided"
-      ? '<span class="pill ' + STATUS_CLASS[g.status] + '">' + esc(STATUS_LABEL[g.status]) + '</span>' : "";
+      ? '<span class="pill stamp ' + STATUS_CLASS[g.status] + '">' + esc(STATUS_LABEL[g.status]) + '</span>' : "";
     return '<section class="hero">' +
       '<img src="' + esc(g.logo) + '" alt="' + esc(g.opponent) + ' logo" width="64" height="64">' +
-      '<div><p class="kick">NEXT UP</p>' +
+      '<div class="hero-main"><p class="kick">NEXT UP</p>' +
       '<h2>vs ' + esc(g.opponent) + '</h2>' +
-      '<p class="meta">' + esc(fmtWhen(g)) + ' · ' + esc(g.tier) + ' tier</p>' +
+      '<p class="meta">' + esc(fmtWhen(g)) + ' · ' + esc(g.tier) + ' tier</p>' + pill +
+      '</div>' +
       '<div class="cd" id="cd"><div><b data-cd="d">–</b><span>DAYS</span></div>' +
       '<div><b data-cd="h">–</b><span>HRS</span></div>' +
       '<div><b data-cd="m">–</b><span>MIN</span></div>' +
-      '<div><b data-cd="s">–</b><span>SEC</span></div></div>' + pill +
-      '</div></section>';
+      '<div><b data-cd="s">–</b><span>SEC</span></div></div>' +
+      '</section>';
   }
 
   function startCountdown(puckTime) {
@@ -114,27 +120,22 @@
     var counts = { listed: 0, sold: 0, attending: 0, exchanged: 0, undecided: 0 };
     games.forEach(function (g) { counts[g.status] = (counts[g.status] || 0) + 1; });
     var decided = games.length - counts.undecided;
-    var C = 2 * Math.PI * 40, off = 0, arcs = "";
-    [["listed", "#2dd4bf"], ["sold", "#4ade80"], ["attending", "#60a5fa"], ["exchanged", "#fbbf24"]]
-      .forEach(function (pair) {
-        var n = counts[pair[0]];
-        if (!n) return;
-        var len = (n / games.length) * C;
-        arcs += '<circle class="arc" cx="48" cy="48" r="40" fill="none" stroke="' + pair[1] +
-          '" stroke-width="11" stroke-dasharray="' + len.toFixed(1) + " " + C.toFixed(1) +
-          '" stroke-dashoffset="' + (-off).toFixed(1) + '"/>';
-        off += len;
-      });
-    var leg = ["listed", "sold", "attending", "exchanged", "undecided"].map(function (s) {
-      var color = { listed: "#2dd4bf", sold: "#4ade80", attending: "#60a5fa",
-                    exchanged: "#fbbf24", undecided: "#5f7a83" }[s];
-      return '<div><i style="background:' + color + '"></i>' + STATUS_LABEL[s] + ' · ' + counts[s] + "</div>";
+    var order = ["attending", "exchanged", "sold", "listed", "undecided"];
+    var colors = { listed: "#2dd4bf", sold: "#3fae6a", attending: "#3b82c4",
+                   exchanged: "#c99a2e", undecided: "#33454f" };
+    var stack = order.map(function (st) {
+      if (!counts[st]) return "";
+      var pct = (counts[st] / games.length * 100).toFixed(1);
+      return '<i style="width:' + pct + '%;background:' + colors[st] + '"></i>';
     }).join("");
-    return '<section class="card" id="mixcard"><h3>SEASON MIX</h3><div class="ringwrap">' +
-      '<div class="ringc"><svg class="ring" width="96" height="96" viewBox="0 0 96 96">' +
-      '<circle class="trk" cx="48" cy="48" r="40" fill="none" stroke-width="11"/>' + arcs + "</svg>" +
-      '<div class="ctr"><b>' + decided + "</b><span>SET</span></div></div>" +
-      '<div class="rleg">' + leg + "</div></div></section>";
+    var leg = order.map(function (st) {
+      return '<p><i style="background:' + colors[st] + '"></i>' + STATUS_LABEL[st] +
+        ' <b>' + counts[st] + "</b></p>";
+    }).join("");
+    return '<section class="card" id="mixcard"><h3>SEASON MIX</h3>' +
+      '<p class="mixnum"><b>' + decided + '</b><span> of ' + games.length + ' set</span></p>' +
+      '<div class="stack" aria-hidden="true">' + stack + "</div>" +
+      '<div class="mixleg">' + leg + "</div></section>";
   }
   function renderPulseShell() {
     return '<section class="card" id="pulsecard"><h3>MARKET PULSE</h3><div class="bigstat" id="pulse"></div></section>';
@@ -233,8 +234,8 @@
           ' data-game="' + g.gameId + '"' +
           ' aria-label="' + esc(g.opponent) + " " + esc(fmtWhen(g)) + " — " + esc(g.tier) +
           " tier — " + esc(STATUS_LABEL[g.status]) + '">' +
-          "<span>" + day + "</span></button>" +
-          '<span class="tcode">' + esc(tc) + "</span></span>";
+          "<b>" + day + "</b>" +
+          '<span class="tcode">' + esc(g.abbrev) + " · " + esc(tc) + "</span></button></span>";
       }).join("");
       var n = byMonth[m].length, rws = Math.ceil(n / 5), cls = Math.ceil(n / rws);
       return '<div class="mrow"><div class="mlab">' + monthName(m) + '</div><div class="dots" style="--cols:' + cls + '">' + dots + "</div></div>";
@@ -244,7 +245,7 @@
       return '<span><i style="background:' + s[1] + '"></i>' + s[0] + "</span>";
     }).join("");
     return '<section class="card"><h3>SEASON TIMELINE</h3><div class="tgrid">' + rows + "</div>" +
-      '<div class="tlegend">Code under each date = Sharks pricing tier</div>' +
+      '<div class="tlegend">Cell = date · opponent · Sharks pricing tier</div>' +
       '<div class="skey">' + skey + "</div>" +
       '<div class="gdetail" id="gdetail"></div></section>';
   }
@@ -369,7 +370,7 @@
         var g = it.g, urgent = (it.cutoff - now) < 72 * 3600 * 1000;
         var tag = it.listed ? "Listed" : "No plan yet";
         return '<div class="qrow' + (urgent ? " urgent" : "") + '">' +
-          '<div class="qmain"><b>' + esc(g.team) + "</b><span> · " + esc(fmtWhen(g)) + "</span></div>" +
+          '<div class="qmain"><b>' + esc(g.opponent || g.team) + "</b><span> · " + esc(fmtWhen(g)) + "</span></div>" +
           '<div class="qcut">cutoff ' + fmtDur(it.cutoff - now) + "</div>" +
           '<div class="qsub">' + tag + " · " + esc(g.tier) + " tier</div></div>";
       }).join("");
@@ -383,7 +384,10 @@
     var when = d && !isNaN(d) ? d.toLocaleString(undefined, {
       month: "short", day: "numeric", hour: "numeric", minute: "2-digit"
     }) : "—";
-    return '<div class="ft">Data refreshes daily · Updated ' + esc(when) + "</div>";
+    return '<footer class="ft"><svg viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true">' +
+      '<path class="wave" d="M0,120 L0,86 Q120,64 240,78 T600,70 L600,120 Z"/>' +
+      '<path class="fin" d="M392,74 Q404,34 438,18 Q424,52 430,76 Z"/></svg>' +
+      "<p>Data refreshes daily · Updated " + esc(when) + "</p></footer>";
   }
 
   function select(gameId) {
@@ -418,6 +422,7 @@
     state.tierMeds = tierMedians(games);
     var app = $("#app");
     app.innerHTML =
+      renderTopbar() +
       renderHero(next) +
       '<div class="grid2">' + renderQueue() + renderPulseShell() + "</div>" +
       renderTimeline(games) +
