@@ -239,7 +239,7 @@
           ' aria-label="' + esc(g.opponent) + " " + esc(fmtWhen(g)) + " — " + esc(g.tier) +
           " tier — " + esc(STATUS_LABEL[g.status]) + '">' +
           "<b>" + day + "</b></button>" +
-          '<span class="tcode">' + esc(g.abbrev) + " · " + esc(tc) + "</span></span>";
+          '<span class="tcode">' + esc(tc) + "</span></span>";
       }).join("");
       return '<div class="mrow"><div class="mlab">' + monthName(m) + '</div><div class="dots">' + dots + "</div></div>";
     }).join("");
@@ -248,7 +248,7 @@
       return '<span><i style="background:' + s[1] + '"></i>' + s[0] + "</span>";
     }).join("");
     return '<section class="card"><h3>SEASON TIMELINE</h3><div class="tgrid">' + rows + "</div>" +
-      '<div class="tlegend">Circle = date · label = opponent · Sharks pricing tier · teal ring = open</div>' +
+      '<div class="tlegend">Circle = date · label = Sharks pricing tier · teal ring = open</div>' +
       '<div class="skey">' + skey + "</div>" +
       '<div class="gdetail" id="gdetail"></div></section>';
   }
