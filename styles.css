@@ -104,12 +104,15 @@ button{font-family:inherit}
 /* timeline: date circles (his call: fewer rows per month than boxes).
    Open dates get a thick teal ring + teal date so availability reads at a
    glance; decided games fill with their status color and recede. */
-.mrow{display:flex;gap:12px;align-items:flex-start;margin:10px 0}
-.mlab{width:36px;flex:none;font-family:var(--mono);font-size:11px;font-weight:800;
-  color:var(--dim);padding-top:12px;letter-spacing:.1em}
-.dots{display:flex;gap:4px;flex-wrap:nowrap;align-items:flex-start;flex:1;min-width:0;padding:5px 3px}
-.tcell{display:flex;flex-direction:column;align-items:center;gap:3px;flex:1 1 0;max-width:46px;min-width:0}
-.dot{--sc:var(--open);width:min(40px,100%);height:auto;aspect-ratio:1;flex:none;padding:0;cursor:pointer;
+/* month label above the row so the full width goes to circles; cell width
+   is sized for the densest month (10 games) so every circle is identical */
+.mrow{display:flex;flex-direction:column;gap:2px;margin:10px 0}
+.mlab{font-family:var(--mono);font-size:11px;font-weight:800;
+  color:var(--dim);letter-spacing:.1em}
+.dots{display:flex;gap:4px;flex-wrap:nowrap;align-items:flex-start;width:100%;padding:5px 3px}
+.tcell{display:flex;flex-direction:column;align-items:center;gap:3px;flex:none;
+  width:min(46px,calc((100% - 36px)/10))}
+.dot{--sc:var(--open);width:min(40px,calc(100% - 4px));height:auto;aspect-ratio:1;flex:none;padding:0;cursor:pointer;
   display:flex;align-items:center;justify-content:center;border-radius:50%;
   background:#0a141b;color:var(--ink);border:2px solid #22363f;
   -webkit-tap-highlight-color:transparent}
@@ -221,7 +224,7 @@ button{font-family:inherit}
   .tgrid::-webkit-scrollbar-thumb{background:#1e3a3a;border-radius:3px}
   .tgrid .mrow{flex-direction:column;gap:8px;margin:0;flex:none;scroll-snap-align:start}
   .tgrid .mlab{padding-top:0;width:auto}
-  .tgrid .dots{flex:none}
-  .tgrid .tcell{flex:none;width:46px}
+  .tgrid .dots{width:auto}
+  .tgrid .tcell{width:46px}
   #econcard .snap{display:grid;grid-template-columns:1fr;gap:0}
 }
