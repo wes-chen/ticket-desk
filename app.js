@@ -238,19 +238,17 @@
           ' data-game="' + g.gameId + '"' +
           ' aria-label="' + esc(g.opponent) + " " + esc(fmtWhen(g)) + " — " + esc(g.tier) +
           " tier — " + esc(STATUS_LABEL[g.status]) + '">' +
-          "<b>" + day + "</b>" +
-          '<span class="tcode">' + esc(g.abbrev) + " · " + esc(tc) + "</span>" +
-          '<span class="st">' + esc(STATUS_SHORT[g.status]) + "</span></button></span>";
+          "<b>" + day + "</b></button>" +
+          '<span class="tcode">' + esc(g.abbrev) + " · " + esc(tc) + "</span></span>";
       }).join("");
-      var n = byMonth[m].length, rws = Math.ceil(n / 5), cls = Math.ceil(n / rws);
-      return '<div class="mrow"><div class="mlab">' + monthName(m) + '</div><div class="dots" style="--cols:' + cls + '">' + dots + "</div></div>";
+      return '<div class="mrow"><div class="mlab">' + monthName(m) + '</div><div class="dots">' + dots + "</div></div>";
     }).join("");
     var skey = [["Listed", "#2dd4bf"], ["Sold", "#4ade80"], ["Going", "#60a5fa"],
                 ["Exchanged", "#fbbf24"], ["To decide (outlined)", "#2dd4bf"]].map(function (s) {
       return '<span><i style="background:' + s[1] + '"></i>' + s[0] + "</span>";
     }).join("");
     return '<section class="card"><h3>SEASON TIMELINE</h3><div class="tgrid">' + rows + "</div>" +
-      '<div class="tlegend">Cell = date · opponent · Sharks pricing tier</div>' +
+      '<div class="tlegend">Circle = date · label = opponent · Sharks pricing tier · teal ring = open</div>' +
       '<div class="skey">' + skey + "</div>" +
       '<div class="gdetail" id="gdetail"></div></section>';
   }
