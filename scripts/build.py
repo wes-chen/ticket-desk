@@ -36,7 +36,8 @@ import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
-SITE_FILES = ["index.html", "styles.css", "app.js", "assets/footer-duotone.webp"]
+SITE_FILES = ["index.html", "styles.css", "app.js", "assets/footer-duotone.webp",
+              "assets/wave-points.webp"]
 DATA_FILES = ["data/schedule.json", "data/outcomes.json"]
 # Order matters only for which failure is reported first; both must pass.
 GATES = ["scripts/check_privacy.py", "scripts/check_readonly.py"]
@@ -139,7 +140,8 @@ def self_test() -> int:
     privacy, readonly = PRIVACY, READONLY
     # Spelled out, not derived from SITE_FILES/DATA_FILES: an expectation computed from
     # the constant under test cannot notice that constant losing a file.
-    expected_files = ["app.js", "assets/footer-duotone.webp", "data/outcomes.json",
+    expected_files = ["app.js", "assets/footer-duotone.webp", "assets/wave-points.webp",
+                      "data/outcomes.json",
                       "data/schedule.json", "index.html", "styles.css"]
 
     # 1. Fresh tree, no dist/: the case that used to fail on the circular message.

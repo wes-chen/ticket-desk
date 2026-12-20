@@ -390,7 +390,7 @@
       month: "short", day: "numeric", hour: "numeric", minute: "2-digit"
     }) : "—";
     return '<footer class="ft">' +
-      "<p>Data refreshes daily · Updated " + esc(when) + "</p></footer>";
+      "<p>Data refreshes daily · Updated " + esc(when) + " · Wave after Hokusai</p></footer>";
   }
 
   function select(gameId) {

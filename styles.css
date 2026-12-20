@@ -3,7 +3,7 @@
    no webfonts, no gradients or glow: teal is a signal, not a wash. */
 *{box-sizing:border-box}
 :root{
-  --bg:#05090d; --panel:#05090d; --line:#1c2f3a;
+  --bg:#05090d; --panel:transparent; --line:#1c2f3a;
   --ink:#e8f1f2; --mut:#8fa6ad; --dim:#637d87;
   --teal:#2dd4bf; --teal-dk:#0d9488;
   --going:#60a5fa; --sold:#4ade80; --exch:#fbbf24; --open:#2dd4bf;
@@ -17,7 +17,16 @@ body{
   margin:0; background:#020507; color:var(--ink);
   font-family:var(--display);
 }
-.dash{max-width:480px;margin:0 auto;background:var(--bg);padding:var(--pad) var(--pad) 0;min-height:100vh;
+/* Hokusai Great Wave as point art, fixed behind everything (his call:
+   stronger + fixed). Content scrolls over a stationary wave; the dash
+   scrim keeps dots from fighting the data. */
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:url("assets/wave-points.webp") 32% top/cover no-repeat;
+  opacity:.34;
+  -webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent 98%);
+  mask-image:linear-gradient(to bottom,#000 55%,transparent 98%)}
+.dash{position:relative;z-index:1;max-width:480px;margin:0 auto;
+  background:rgba(5,9,13,.38);padding:var(--pad) var(--pad) 0;min-height:100vh;
   border-left:1px solid var(--line);border-right:1px solid var(--line)}
 .loading,.noscript,.err{color:var(--mut);text-align:center;padding:48px 16px;font-size:15px}
 button{font-family:inherit}
