@@ -543,7 +543,7 @@
    "tier": "D",
    "trend": [
     80,
-    80,
+    null,
     null,
     null,
     null,
@@ -574,9 +574,9 @@
    "tier": "A",
    "trend": [
     148,
-    148,
     167,
     161,
+    null,
     null,
     null,
     null,
@@ -606,11 +606,11 @@
    "trend": [
     89,
     89,
-    89,
     87,
     90,
     89,
     88,
+    null,
     null,
     null,
     null,
@@ -625,9 +625,9 @@
    "date": "2026-12-26",
    "gameId": 2026020611,
    "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-   "marketCount": 8,
+   "marketCount": 9,
    "marketMax": 250,
-   "marketMedian": 212,
+   "marketMedian": 205,
    "marketMin": 160,
    "marketWithheld": false,
    "opponent": "Vegas Golden Knights",
@@ -635,7 +635,6 @@
    "status": "attending",
    "tier": "A+",
    "trend": [
-    189,
     189,
     179,
     162,
@@ -648,7 +647,8 @@
     206,
     210,
     208,
-    212
+    212,
+    205
    ]
   },
   {
@@ -657,8 +657,8 @@
    "gameId": 2026020653,
    "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
    "marketCount": 12,
-   "marketMax": 199,
-   "marketMedian": 142,
+   "marketMax": 220,
+   "marketMedian": 148,
    "marketMin": 130,
    "marketWithheld": false,
    "opponent": "Philadelphia Flyers",
@@ -667,7 +667,6 @@
    "tier": "A",
    "trend": [
     145,
-    145,
     null,
     null,
     140,
@@ -679,7 +678,8 @@
     145,
     140,
     142,
-    142
+    142,
+    148
    ]
   },
   {
@@ -687,9 +687,9 @@
    "date": "2027-01-02",
    "gameId": 2026020663,
    "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-   "marketCount": 8,
+   "marketCount": 10,
    "marketMax": 725,
-   "marketMedian": 207,
+   "marketMedian": 221,
    "marketMin": 167,
    "marketWithheld": false,
    "opponent": "Toronto Maple Leafs",
@@ -697,7 +697,6 @@
    "status": "attending",
    "tier": "A+",
    "trend": [
-    204,
     204,
     null,
     null,
@@ -710,7 +709,8 @@
     207,
     207,
     207,
-    207
+    207,
+    221
    ]
   },
   {
@@ -729,7 +729,6 @@
    "tier": "D",
    "trend": [
     102,
-    102,
     null,
     null,
     null,
@@ -739,6 +738,7 @@
     164,
     165,
     166,
+    180,
     180,
     180,
     180
@@ -762,7 +762,7 @@
     106,
     106,
     106,
-    106,
+    null,
     null,
     null,
     null,
@@ -796,7 +796,7 @@
     250,
     250,
     250,
-    250,
+    null,
     null,
     null,
     null,
@@ -1365,6 +1365,6 @@
    ]
   }
  ],
- "generated_at": "2026-12-21T15:58:55.221583+00:00",
+ "generated_at": "2026-12-22T15:59:45.328864+00:00",
  "season": "2026-27"
 }
