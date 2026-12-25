@@ -573,7 +573,7 @@
    "status": "attending",
    "tier": "A",
    "trend": [
-    161,
+    null,
     null,
     null,
     null,
@@ -604,10 +604,10 @@
    "status": "attending",
    "tier": "D",
    "trend": [
-    87,
     90,
     89,
     88,
+    null,
     null,
     null,
     null,
@@ -625,9 +625,9 @@
    "date": "2026-12-26",
    "gameId": 2026020611,
    "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-   "marketCount": 6,
-   "marketMax": 250,
-   "marketMedian": 239,
+   "marketCount": 5,
+   "marketMax": 230,
+   "marketMedian": 204,
    "marketMin": 170,
    "marketWithheld": false,
    "opponent": "Vegas Golden Knights",
@@ -635,7 +635,6 @@
    "status": "attending",
    "tier": "A+",
    "trend": [
-    162,
     160,
     168,
     184,
@@ -648,7 +647,8 @@
     212,
     205,
     209,
-    239
+    239,
+    204
    ]
   },
   {
@@ -659,14 +659,13 @@
    "marketCount": 14,
    "marketMax": 383,
    "marketMedian": 150,
-   "marketMin": 127,
+   "marketMin": 120,
    "marketWithheld": false,
    "opponent": "Philadelphia Flyers",
    "puckTime": "2027-01-01T21:00:00Z",
    "status": "attending",
    "tier": "A",
    "trend": [
-    null,
     140,
     142,
     142,
@@ -679,6 +678,7 @@
     142,
     148,
     149,
+    150,
     150
    ]
   },
@@ -687,9 +687,9 @@
    "date": "2027-01-02",
    "gameId": 2026020663,
    "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-   "marketCount": 10,
+   "marketCount": 9,
    "marketMax": 725,
-   "marketMedian": 216,
+   "marketMedian": 207,
    "marketMin": 167,
    "marketWithheld": false,
    "opponent": "Toronto Maple Leafs",
@@ -697,7 +697,6 @@
    "status": "attending",
    "tier": "A+",
    "trend": [
-    null,
     null,
     null,
     null,
@@ -710,7 +709,8 @@
     207,
     221,
     207,
-    216
+    216,
+    207
    ]
   },
   {
@@ -731,7 +731,6 @@
     null,
     null,
     null,
-    null,
     180,
     164,
     165,
@@ -740,6 +739,7 @@
     180,
     180,
     180,
+    185,
     185,
     185
    ]
@@ -759,7 +759,7 @@
    "status": "attending",
    "tier": "C",
    "trend": [
-    106,
+    null,
     null,
     null,
     null,
@@ -793,7 +793,7 @@
     250,
     250,
     250,
-    250,
+    null,
     null,
     null,
     null,
@@ -1365,6 +1365,6 @@
    ]
   }
  ],
- "generated_at": "2026-12-24T15:58:27.561130+00:00",
+ "generated_at": "2026-12-25T15:58:14.889171+00:00",
  "season": "2026-27"
 }
