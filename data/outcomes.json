@@ -604,9 +604,9 @@
    "status": "attending",
    "tier": "D",
    "trend": [
-    90,
     89,
     88,
+    null,
     null,
     null,
     null,
@@ -625,17 +625,16 @@
    "date": "2026-12-26",
    "gameId": 2026020611,
    "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-   "marketCount": 5,
-   "marketMax": 230,
-   "marketMedian": 204,
-   "marketMin": 170,
+   "marketCount": 4,
+   "marketMax": 275,
+   "marketMedian": 235,
+   "marketMin": 230,
    "marketWithheld": false,
    "opponent": "Vegas Golden Knights",
    "puckTime": "2026-12-27T03:00:00Z",
    "status": "attending",
    "tier": "A+",
    "trend": [
-    160,
     168,
     184,
     200,
@@ -648,7 +647,8 @@
     205,
     209,
     239,
-    204
+    204,
+    235
    ]
   },
   {
@@ -658,15 +658,14 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
    "marketCount": 14,
    "marketMax": 383,
-   "marketMedian": 150,
-   "marketMin": 120,
+   "marketMedian": 151,
+   "marketMin": 121,
    "marketWithheld": false,
    "opponent": "Philadelphia Flyers",
    "puckTime": "2027-01-01T21:00:00Z",
    "status": "attending",
    "tier": "A",
    "trend": [
-    140,
     142,
     142,
     142,
@@ -679,7 +678,8 @@
     148,
     149,
     150,
-    150
+    150,
+    151
    ]
   },
   {
@@ -687,7 +687,7 @@
    "date": "2027-01-02",
    "gameId": 2026020663,
    "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-   "marketCount": 9,
+   "marketCount": 10,
    "marketMax": 725,
    "marketMedian": 207,
    "marketMin": 167,
@@ -697,7 +697,6 @@
    "status": "attending",
    "tier": "A+",
    "trend": [
-    null,
     null,
     null,
     194,
@@ -710,6 +709,7 @@
     221,
     207,
     216,
+    207,
     207
    ]
   },
@@ -718,17 +718,16 @@
    "date": "2027-01-04",
    "gameId": 2026020680,
    "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-   "marketCount": 2,
+   "marketCount": 3,
    "marketMax": 190,
-   "marketMedian": 185,
-   "marketMin": 180,
+   "marketMedian": 180,
+   "marketMin": 121,
    "marketWithheld": false,
    "opponent": "New Jersey Devils",
    "puckTime": "2027-01-05T03:00:00Z",
    "status": "undecided",
    "tier": "D",
    "trend": [
-    null,
     null,
     null,
     180,
@@ -741,7 +740,8 @@
     180,
     185,
     185,
-    185
+    185,
+    180
    ]
   },
   {
@@ -792,7 +792,7 @@
    "trend": [
     250,
     250,
-    250,
+    null,
     null,
     null,
     null,
@@ -1365,6 +1365,6 @@
    ]
   }
  ],
- "generated_at": "2026-12-25T15:58:14.889171+00:00",
+ "generated_at": "2026-12-26T15:58:01.350924+00:00",
  "season": "2026-27"
 }
