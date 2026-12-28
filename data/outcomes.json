@@ -604,7 +604,7 @@
    "status": "attending",
    "tier": "D",
    "trend": [
-    88,
+    null,
     null,
     null,
     null,
@@ -635,7 +635,6 @@
    "status": "attending",
    "tier": "A+",
    "trend": [
-    184,
     200,
     202,
     203,
@@ -648,6 +647,7 @@
     239,
     204,
     235,
+    null,
     null
    ]
   },
@@ -656,9 +656,9 @@
    "date": "2027-01-01",
    "gameId": 2026020653,
    "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-   "marketCount": 11,
+   "marketCount": 10,
    "marketMax": 196,
-   "marketMedian": 162,
+   "marketMedian": 163,
    "marketMin": 118,
    "marketWithheld": false,
    "opponent": "Philadelphia Flyers",
@@ -666,7 +666,6 @@
    "status": "attending",
    "tier": "A",
    "trend": [
-    142,
     142,
     142,
     142,
@@ -679,7 +678,8 @@
     150,
     150,
     151,
-    162
+    162,
+    163
    ]
   },
   {
@@ -688,8 +688,8 @@
    "gameId": 2026020663,
    "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
    "marketCount": 7,
-   "marketMax": 225,
-   "marketMedian": 219,
+   "marketMax": 255,
+   "marketMedian": 223,
    "marketMin": 170,
    "marketWithheld": false,
    "opponent": "Toronto Maple Leafs",
@@ -697,7 +697,6 @@
    "status": "attending",
    "tier": "A+",
    "trend": [
-    null,
     194,
     180,
     180,
@@ -710,7 +709,8 @@
     216,
     207,
     207,
-    219
+    219,
+    223
    ]
   },
   {
@@ -718,9 +718,9 @@
    "date": "2027-01-04",
    "gameId": 2026020680,
    "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-   "marketCount": 9,
-   "marketMax": 190,
-   "marketMedian": 121,
+   "marketCount": 8,
+   "marketMax": 180,
+   "marketMedian": 120,
    "marketMin": 98,
    "marketWithheld": false,
    "opponent": "New Jersey Devils",
@@ -728,7 +728,6 @@
    "status": "undecided",
    "tier": "D",
    "trend": [
-    null,
     180,
     164,
     165,
@@ -741,7 +740,8 @@
     185,
     185,
     180,
-    121
+    121,
+    120
    ]
   },
   {
@@ -751,8 +751,8 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
    "marketCount": 2,
    "marketMax": 180,
-   "marketMedian": 180,
-   "marketMin": 180,
+   "marketMedian": 170,
+   "marketMin": 160,
    "marketWithheld": false,
    "opponent": "Dallas Stars",
    "puckTime": "2027-01-07T03:00:00Z",
@@ -771,8 +771,8 @@
     null,
     null,
     null,
-    null,
-    180
+    180,
+    170
    ]
   },
   {
@@ -790,7 +790,7 @@
    "status": "attending",
    "tier": "A",
    "trend": [
-    250,
+    null,
     null,
     null,
     null,
@@ -833,7 +833,7 @@
     174,
     174,
     174,
-    174,
+    null,
     null
    ]
   },
@@ -1365,6 +1365,6 @@
    ]
   }
  ],
- "generated_at": "2026-12-27T15:58:20.528868+00:00",
+ "generated_at": "2026-12-28T15:58:19.024505+00:00",
  "season": "2026-27"
 }
