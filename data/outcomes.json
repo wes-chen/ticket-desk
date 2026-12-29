@@ -635,7 +635,6 @@
    "status": "attending",
    "tier": "A+",
    "trend": [
-    200,
     202,
     203,
     206,
@@ -648,6 +647,7 @@
     204,
     235,
     null,
+    null,
     null
    ]
   },
@@ -656,9 +656,9 @@
    "date": "2027-01-01",
    "gameId": 2026020653,
    "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-   "marketCount": 10,
-   "marketMax": 196,
-   "marketMedian": 163,
+   "marketCount": 9,
+   "marketMax": 230,
+   "marketMedian": 167,
    "marketMin": 118,
    "marketWithheld": false,
    "opponent": "Philadelphia Flyers",
@@ -666,7 +666,6 @@
    "status": "attending",
    "tier": "A",
    "trend": [
-    142,
     142,
     142,
     145,
@@ -679,7 +678,8 @@
     150,
     151,
     162,
-    163
+    163,
+    167
    ]
   },
   {
@@ -687,17 +687,16 @@
    "date": "2027-01-02",
    "gameId": 2026020663,
    "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-   "marketCount": 7,
-   "marketMax": 255,
-   "marketMedian": 223,
-   "marketMin": 170,
+   "marketCount": 8,
+   "marketMax": 625,
+   "marketMedian": 228,
+   "marketMin": 197,
    "marketWithheld": false,
    "opponent": "Toronto Maple Leafs",
    "puckTime": "2027-01-03T00:00:00Z",
    "status": "attending",
    "tier": "A+",
    "trend": [
-    194,
     180,
     180,
     207,
@@ -710,7 +709,8 @@
     207,
     207,
     219,
-    223
+    223,
+    228
    ]
   },
   {
@@ -721,14 +721,13 @@
    "marketCount": 8,
    "marketMax": 180,
    "marketMedian": 120,
-   "marketMin": 98,
+   "marketMin": 100,
    "marketWithheld": false,
    "opponent": "New Jersey Devils",
    "puckTime": "2027-01-05T03:00:00Z",
-   "status": "undecided",
+   "status": "attending",
    "tier": "D",
    "trend": [
-    180,
     164,
     165,
     166,
@@ -741,6 +740,7 @@
     185,
     180,
     121,
+    120,
     120
    ]
   },
@@ -770,8 +770,8 @@
     null,
     null,
     null,
-    null,
     180,
+    170,
     170
    ]
   },
@@ -832,7 +832,7 @@
     174,
     174,
     174,
-    174,
+    null,
     null,
     null
    ]
@@ -1365,6 +1365,6 @@
    ]
   }
  ],
- "generated_at": "2026-12-28T15:58:19.024505+00:00",
+ "generated_at": "2026-12-29T15:59:36.406221+00:00",
  "season": "2026-27"
 }
