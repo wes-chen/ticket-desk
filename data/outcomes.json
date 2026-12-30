@@ -635,7 +635,6 @@
    "status": "attending",
    "tier": "A+",
    "trend": [
-    202,
     203,
     206,
     210,
@@ -648,6 +647,7 @@
     235,
     null,
     null,
+    null,
     null
    ]
   },
@@ -657,16 +657,15 @@
    "gameId": 2026020653,
    "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
    "marketCount": 9,
-   "marketMax": 230,
-   "marketMedian": 167,
-   "marketMin": 118,
+   "marketMax": 250,
+   "marketMedian": 162,
+   "marketMin": 140,
    "marketWithheld": false,
    "opponent": "Philadelphia Flyers",
    "puckTime": "2027-01-01T21:00:00Z",
    "status": "attending",
    "tier": "A",
    "trend": [
-    142,
     142,
     145,
     140,
@@ -679,7 +678,8 @@
     151,
     162,
     163,
-    167
+    167,
+    162
    ]
   },
   {
@@ -687,17 +687,16 @@
    "date": "2027-01-02",
    "gameId": 2026020663,
    "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-   "marketCount": 8,
+   "marketCount": 10,
    "marketMax": 625,
-   "marketMedian": 228,
-   "marketMin": 197,
+   "marketMedian": 216,
+   "marketMin": 190,
    "marketWithheld": false,
    "opponent": "Toronto Maple Leafs",
    "puckTime": "2027-01-03T00:00:00Z",
    "status": "attending",
    "tier": "A+",
    "trend": [
-    180,
     180,
     207,
     207,
@@ -710,7 +709,8 @@
     207,
     219,
     223,
-    228
+    228,
+    216
    ]
   },
   {
@@ -718,8 +718,8 @@
    "date": "2027-01-04",
    "gameId": 2026020680,
    "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-   "marketCount": 8,
-   "marketMax": 180,
+   "marketCount": 10,
+   "marketMax": 250,
    "marketMedian": 120,
    "marketMin": 100,
    "marketWithheld": false,
@@ -728,7 +728,6 @@
    "status": "attending",
    "tier": "D",
    "trend": [
-    164,
     165,
     166,
     180,
@@ -741,6 +740,7 @@
     180,
     121,
     120,
+    120,
     120
    ]
   },
@@ -749,9 +749,9 @@
    "date": "2027-01-06",
    "gameId": 2026020693,
    "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-   "marketCount": 2,
-   "marketMax": 180,
-   "marketMedian": 170,
+   "marketCount": 1,
+   "marketMax": 160,
+   "marketMedian": 160,
    "marketMin": 160,
    "marketWithheld": false,
    "opponent": "Dallas Stars",
@@ -769,10 +769,10 @@
     null,
     null,
     null,
-    null,
     180,
     170,
-    170
+    170,
+    160
    ]
   },
   {
@@ -831,7 +831,7 @@
     174,
     174,
     174,
-    174,
+    null,
     null,
     null,
     null
@@ -1365,6 +1365,6 @@
    ]
   }
  ],
- "generated_at": "2026-12-29T15:59:36.406221+00:00",
+ "generated_at": "2026-12-30T15:58:35.615016+00:00",
  "season": "2026-27"
 }
